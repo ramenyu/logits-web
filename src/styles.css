@@ -84,6 +84,7 @@ img {
   display: flex;
   justify-content: flex-start;
   align-items: flex-start;
+  z-index: 20;
 }
 
 .logo {
@@ -92,6 +93,21 @@ img {
   gap: 8px;
   user-select: none;
   -webkit-user-select: none;
+}
+
+.logo-button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+}
+
+.logo-button:focus-visible {
+  outline: 1px solid var(--line);
+  outline-offset: 4px;
 }
 
 .logo img {
@@ -113,6 +129,7 @@ img {
 .figure-grid {
   position: absolute;
   inset: 0;
+  pointer-events: none;
   transition:
     opacity 420ms ease,
     transform 420ms ease;
@@ -137,6 +154,7 @@ img {
   cursor: pointer;
   perspective: 1200px;
   border-radius: 12px;
+  pointer-events: auto;
 }
 
 .figure-card-inner {

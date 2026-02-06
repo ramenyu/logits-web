@@ -59,6 +59,19 @@ export default function App() {
     event.preventDefault();
   };
 
+  const handleLogoReset = () => {
+    setPinnedCards(() => new Set());
+
+    if (typeof document !== "undefined") {
+      const forms = document.querySelectorAll(".waitlist-form, .all-flipped-form");
+      forms.forEach((form) => form.reset());
+    }
+
+    if (typeof window !== "undefined") {
+      window.scrollTo({ top: 0, left: 0, behavior: "smooth" });
+    }
+  };
+
   const handleCardClick = (cardId) => {
     setPinnedCards((prev) => {
       const next = new Set(prev);
@@ -151,10 +164,15 @@ export default function App() {
     <div className="landing-stage">
       <main className="landing-canvas" aria-label="Logits landing page">
         <header className="top-bar">
-          <div className="logo" aria-label="Logits">
+          <button
+            type="button"
+            className="logo logo-button"
+            aria-label="Return to home default"
+            onClick={handleLogoReset}
+          >
             <img className="logo-mark" src="/assets/logo-mark.svg" alt="" draggable="false" />
             <img className="logo-type" src="/assets/logo-type.svg" alt="Logits" draggable="false" />
-          </div>
+          </button>
         </header>
 
         <section
