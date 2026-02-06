@@ -278,15 +278,7 @@ img {
   height: 100%;
   border: 0;
   border-radius: inherit;
-  background:
-    linear-gradient(
-      to bottom,
-      rgba(232, 230, 220, 0.08) 0px,
-      rgba(232, 230, 220, 0.08) 1px,
-      transparent 1px,
-      transparent 3px
-    ),
-    #26282b;
+  background: #292929;
   --tv-dot-width: 40px;
   --tv-dot-height: 41px;
   overflow: hidden;
@@ -339,7 +331,7 @@ img {
 
 .all-flipped-reveal {
   position: absolute;
-  left: 1017px;
+  left: 1035px;
   top: 93px;
   width: 520px;
   height: 828px;
@@ -453,7 +445,7 @@ img {
 }
 
 .center-panel.is-shifted {
-  transform: translateX(-284px);
+  transform: translateX(-302px);
 }
 
 .center-eyebrow {
