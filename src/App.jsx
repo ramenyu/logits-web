@@ -28,6 +28,7 @@ const CARD_DEFS = [
 ];
 
 const HORIZONTAL_LINES = [70, 945, 1044, 1080];
+const DESKTOP_BASE_SCALE = 0.9;
 
 const VERTICAL_LINES = [
   { x: 60, y: 94.5, h: 827.5 },
@@ -42,7 +43,7 @@ export default function App() {
 
   useEffect(() => {
     const updateScale = () => {
-      const scale = Math.min(1, window.innerWidth / 1920);
+      const scale = Math.min(1, (window.innerWidth / 1920) * DESKTOP_BASE_SCALE);
       document.documentElement.style.setProperty("--landing-scale", scale.toFixed(4));
     };
 

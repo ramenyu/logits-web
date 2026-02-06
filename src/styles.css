@@ -8,6 +8,7 @@
   --panel-ink: #dbdbdb;
   --line: rgba(41, 41, 41, 0.65);
   --landing-scale: 1;
+  --landing-offset-y: 14px;
 }
 
 * {
@@ -58,14 +59,14 @@ img {
 .landing-stage {
   position: relative;
   width: 100%;
-  height: calc(1080px * var(--landing-scale));
+  height: calc((1080px * var(--landing-scale)) + var(--landing-offset-y));
   overflow: hidden;
 }
 
 .landing-canvas {
   position: absolute;
   left: 50%;
-  top: 0;
+  top: var(--landing-offset-y);
   width: 1920px;
   height: 1080px;
   background: var(--page-bg);
